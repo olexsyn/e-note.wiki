@@ -1,2 +1,2 @@
-- [Linux](../Linux)
-- [Python](../python.md)
+- [Linux](./Linux)
+- [Python](./python.md)
