@@ -1,3 +1,3 @@
 [Home](./)
 - [Linux](./Linux)
-- [Python](./python)
+- [Python](./Python)
